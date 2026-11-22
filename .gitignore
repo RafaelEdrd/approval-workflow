@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.pyc
+*.db
+*.sqlite3
+.env
+*.egg-info/
+dist/
+build/
+
+# Configuration may contain credentials
+.env.*
+!.env.example
