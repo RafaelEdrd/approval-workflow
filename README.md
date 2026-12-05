@@ -1,5 +1,7 @@
 ﻿# Approval Workflow
 
+[![CI](https://github.com/RafaelEdrd/approval-workflow/actions/workflows/ci.yml/badge.svg)](https://github.com/RafaelEdrd/approval-workflow/actions/workflows/ci.yml)
+
 A purchase approval REST API built with Python, FastAPI and SQLAlchemy.
 
 The project implements configurable approval routes, ordered review stages, separation of duties, delegation, manual escalation and transactional audit history.
